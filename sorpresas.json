@@ -1,0 +1,235 @@
+{
+  "days": {
+    "1": {
+      "title": "Nuestro primer abrazo después de volver",
+      "message": "¿Te acuerdas de este abrazo?\n\nFue nuestro primer abrazo después de reconciliarnos. Tal vez para los demás solo sea una fotografía, pero para mí representa una segunda oportunidad y un momento que me gusta recordar.\n\nQuería comenzar este calendario con este recuerdo porque, a pesar de las diferencias que hemos tenido, también hemos compartido momentos muy bonitos.\n\nEspero que durante estos 24 días podamos recordar muchos de ellos y crear otros nuevos.\n\nCon cariño, Ricardin.",
+      "photo": "multimedia/regalo-01.jpg",
+      "riddle": {
+        "question": "Soy un círculo que no se dibuja, una distancia que desaparece sin dar un paso y un refugio que no tiene techo. ¿Qué soy?",
+        "answers": [
+          "abrazo",
+          "un abrazo",
+          "el abrazo",
+          "abarazo"
+        ]
+      }
+    },
+    "2": null,
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null,
+    "10": null,
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "20": null,
+    "21": null,
+    "22": null,
+    "23": null,
+    "24": null
+  },
+  "gallery": [
+    {
+      "src": "galeria/foto-01.jpg",
+      "caption": "",
+      "center": true,
+      "original": "IMG_0558.JPG"
+    },
+    {
+      "src": "galeria/foto-31.jpg",
+      "caption": "",
+      "center": false,
+      "original": "81c7cc82-b9a6-5c78-99a0-34fd3fd29481.jpg"
+    },
+    {
+      "src": "galeria/foto-32.jpg",
+      "caption": "",
+      "center": false,
+      "original": "65b62ece-9305-5c14-b38e-2b24e45b1bc3.jpg"
+    },
+    {
+      "src": "galeria/foto-02.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_0675.JPG"
+    },
+    {
+      "src": "galeria/foto-03.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_0742.JPG"
+    },
+    {
+      "src": "galeria/foto-04.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_0745.JPG"
+    },
+    {
+      "src": "galeria/foto-05.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260611_193926_623.jpg"
+    },
+    {
+      "src": "galeria/foto-06.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_004900_946.jpg"
+    },
+    {
+      "src": "galeria/foto-07.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_004916_109.jpg"
+    },
+    {
+      "src": "galeria/foto-08.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_004930_675.jpg"
+    },
+    {
+      "src": "galeria/foto-09.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_013206_280.jpg"
+    },
+    {
+      "src": "galeria/foto-10.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_013237_135.jpg"
+    },
+    {
+      "src": "galeria/foto-11.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_8974.JPG"
+    },
+    {
+      "src": "galeria/foto-12.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_8975.JPG"
+    },
+    {
+      "src": "galeria/foto-13.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_9102.JPG"
+    },
+    {
+      "src": "galeria/foto-14.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_9145.JPG"
+    },
+    {
+      "src": "galeria/foto-15.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_9153.JPG"
+    },
+    {
+      "src": "galeria/foto-16.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_9602.JPG"
+    },
+    {
+      "src": "galeria/foto-17.jpg",
+      "caption": "",
+      "center": false,
+      "original": "MFZU4587.JPG"
+    },
+    {
+      "src": "galeria/foto-18.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 5.58.10 PM (4).jpeg"
+    },
+    {
+      "src": "galeria/foto-19.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.03 PM (1).jpeg"
+    },
+    {
+      "src": "galeria/foto-20.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.03 PM (2).jpeg"
+    },
+    {
+      "src": "galeria/foto-21.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM (1).jpeg"
+    },
+    {
+      "src": "galeria/foto-22.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM (4).jpeg"
+    },
+    {
+      "src": "galeria/foto-23.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM (5).jpeg"
+    },
+    {
+      "src": "galeria/foto-24.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM (6).jpeg"
+    },
+    {
+      "src": "galeria/foto-25.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM.jpeg"
+    },
+    {
+      "src": "galeria/foto-26.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.05 PM (2).jpeg"
+    },
+    {
+      "src": "galeria/foto-27.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.05 PM (3).jpeg"
+    },
+    {
+      "src": "galeria/foto-28.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.05 PM (6).jpeg"
+    },
+    {
+      "src": "galeria/foto-29.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.22.10 PM.jpeg"
+    },
+    {
+      "src": "galeria/foto-30.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.23.12 PM.jpeg"
+    }
+  ]
+}

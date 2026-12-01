@@ -1,0 +1,10 @@
+CALENDARIO DE LA DETECTIVE MÁS LINDA
+1. Extrae el ZIP y sube index.html, sorpresas.json y la carpeta multimedia a un repositorio público de GitHub. En Settings > Pages selecciona Deploy from a branch, main, /(root), Save.
+2. Para añadir una sorpresa, edita sorpresas.json en GitHub (lápiz), cambia null del día correspondiente por un objeto como este y guarda con Commit changes:
+{"title":"Tu sorpresa","message":"Escribe aquí tu mensaje","photo":"multimedia/foto.jpg","voucher":"Vale por una actividad juntos","riddle":{"question":"Pregunta","answers":["respuesta"],"reward":"Premio"}}
+Todos los campos excepto title son opcionales. Conserva las comas entre días. Para fotos en galería, añade elementos a gallery: {"src":"multimedia/foto.jpg","caption":"Un recuerdo"}. Sube primero las imágenes. No publiques fotos privadas ni datos personales sin consentimiento. Todo el contenido publicado es accesible públicamente, incluso las pistas futuras; agrega las sorpresas cerca de su fecha si quieres mantenerlas secretas.
+3. Los cambios aparecerán después de que GitHub Pages termine de publicar; la web consulta el archivo cada minuto y al volver a la pestaña. No cambia la URL. El progreso y los vales se guardan solo en el navegador de ella; no se sincronizan ni notifican al autor. Los acertijos no son protección real.
+4. Para probar localmente, desde esta carpeta ejecuta python -m http.server 8000 y abre http://localhost:8000. Abrir index.html directamente puede impedir cargar JSON. La música original de campanas requiere pulsar Activar música.
+5. Día 1 incluye un ejemplo; días 2 a 24 están vacíos. La apertura por fecha usa Ciudad de México. El día 24 tiene celebración al abrir por primera vez cuando tenga contenido.
+
+6. Nuestra galería es una pantalla independiente y muestra todas las fotos agregadas a gallery.
