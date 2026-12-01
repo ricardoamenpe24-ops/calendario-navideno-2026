@@ -433,10 +433,10 @@ for(let i=0;i<30;i++){
 
 let audio=null;
 $('music').onclick=async()=>{
-  if(!audio){ audio=new Audio('multimedia/heart-and-soul.mp3'); audio.loop=true; audio.volume=.30; audio.playbackRate=.80; audio.defaultPlaybackRate=.80; audio.preservesPitch=true; audio.webkitPreservesPitch=true; }
+  if(!audio){ audio=new Audio('Heart_and_Soul.mp3'); audio.loop=true; audio.volume=.30; audio.playbackRate=.80; audio.defaultPlaybackRate=.80; audio.preservesPitch=true; audio.webkitPreservesPitch=true; }
   if(audio.paused){
     try{ await audio.play(); $('music').textContent='Ⅱ Pausar música'; }
-    catch{ $('status').textContent='No se pudo reproducir la música.'; }
+    catch{ $('music').textContent='No se pudo reproducir la música'; }
   }else{ audio.pause(); $('music').textContent='♫ Activar música'; }
 };
 </script>
