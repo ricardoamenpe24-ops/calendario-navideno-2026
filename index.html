@@ -194,6 +194,7 @@ footer{font-size:13px;opacity:.8;text-align:center}
 
 .gallery-button{display:flex;align-items:center;justify-content:center;gap:16px;width:min(100%,420px);margin:36px auto 24px;padding:20px 24px;border:1px solid #e5c47e;border-radius:16px;background:linear-gradient(135deg,#a63339,#782027);color:#fff4df;font-size:clamp(21px,5vw,28px);box-shadow:0 6px 20px #0004;transition:transform .2s,background .2s}.gallery-button:hover{transform:translateY(-2px);background:#a63339}.gallery-button span{color:#e5c47e}.gallery-button:focus-visible{outline:3px solid #e5c47e;outline-offset:4px}
 .modal-card .photo{max-height:55vh;border:2px solid #b58b42;background:#fff5df;object-fit:contain}
+.gallery-sub{font-family:Georgia,serif;font-style:italic;font-size:16px;line-height:1.65}.gallery-sub::after{content:"✦";display:block;color:#e5c47e;margin:12px auto 0}.reveal-gift{animation:revealGift .65s ease both}@keyframes revealGift{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 </style>
 </head>
 <body>
@@ -220,7 +221,7 @@ footer{font-size:13px;opacity:.8;text-align:center}
     <button class="gallery-button" id="gallery">Nuestra galería <span aria-hidden="true">→</span></button>
     <p class="note" id="status" aria-live="polite"></p>
     <footer>✦ Navidad 2026 ✦</footer></section>
-  <section id="galleryScreen" class="screen" hidden><nav class="screen-nav"><button class="pill" id="galleryBack">← Regalos</button><strong>Calendario navideño 2026</strong></nav><h2 class="gallery-heading">Nuestra galería</h2><p class="gallery-sub">La foto de los deditos va al centro y todas las demás quedan alrededor, como un collage de recuerdos.</p><div id="galleryPhotos" class="gallery-collage"></div></section>
+  <section id="galleryScreen" class="screen" hidden><nav class="screen-nav"><button class="pill" id="galleryBack">← Regalos</button><strong>Calendario navideño 2026</strong></nav><h2 class="gallery-heading">Nuestra galería</h2><p class="gallery-sub">Estos son algunos de los recuerdos que hemos creado juntos en tan poco tiempo. Cada fotografía guarda una historia, una sonrisa y un momento que me encantaría volver a vivir. Y lo más bonito de todo es que esta galería apenas comienza, porque todavía nos quedan muchas historias por escribir, lugares por conocer y recuerdos por crear juntos. ❤️</p><div id="galleryPhotos" class="gallery-collage"></div></section>
   </div>
 </main>
 
@@ -268,7 +269,7 @@ function show(){
     b.setAttribute('aria-label','Día '+n+' del calendario');
     b.innerHTML=`
       <span class="gift-box"></span>
-      <span class="gift-note">${available(n)?(ready?'Sorpresa navideña':'Caso en preparación'):'Se abre el '+n+' de diciembre'}</span>
+      <span class="gift-note">${available(n)?(ready?(n===1?'Un recuerdo especial':'Sorpresa navideña'):'Caso en preparación'):'Se abre el '+n+' de diciembre'}</span>
       <span class="gift-state">${!available(n)?'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> ':''}${giftLabel(n,ready)}</span>
       <span class="gift-tag">${n}</span>`;
     b.onclick=()=>openDay(n);
@@ -310,13 +311,14 @@ function openDay(n){
     return;
   }
   if(d.riddle && !solved.includes(n)){
+    if(d.intro) el('p',d.intro,c);
     el('h2','Resuelve el acertijo',c);
     el('p',d.riddle.question,c);
     const input=el('input','',c); input.className='input'; input.placeholder='Tu respuesta';
     const feedback=el('p','',c); feedback.setAttribute('aria-live','polite');
     const btn=el('button','Desbloquear regalo',c); btn.className='action';
     const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim().replace(/[.!?]+$/,'').trim();
-    btn.onclick=()=>{if((d.riddle.answers||[]).some(a=>norm(a)===norm(input.value))){if(!solved.includes(n)){solved.push(n);save('solved',solved);}btn.disabled=true;input.disabled=true;feedback.textContent='';showUnlockAnimation(c,()=>openDay(n));}else{feedback.textContent='Aún no. ¡Intenta otra vez!';}};
+    btn.onclick=()=>{if((d.riddle.answers||[]).some(a=>norm(a)===norm(input.value))){btn.disabled=true;input.disabled=true;solved.push(n);save('solved',solved);showUnlockAnimation(c,()=>{if(!$('modal').classList.contains('active')||!c.querySelector('.unlock-scene'))return;openDay(n);c.classList.add('reveal-gift');setTimeout(()=>c.classList.remove('reveal-gift'),700);});}else{feedback.textContent='Aún no. ¡Intenta otra vez!';}};
     input.addEventListener('keydown',e=>{if(e.key==='Enter')btn.click()});
     return;
   }
