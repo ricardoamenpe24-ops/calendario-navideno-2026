@@ -1,0 +1,255 @@
+{
+  "days": {
+    "1": {
+      "title": "Nuestro primer abrazo después de volver",
+      "message": "¿Te acuerdas de este abrazo?\n\nFue nuestro primer abrazo después de reconciliarnos. Tal vez para los demás solo sea una fotografía, pero para mí representa una segunda oportunidad y un momento que me gusta recordar.\n\nQuería comenzar este calendario con este recuerdo porque, a pesar de las diferencias que hemos tenido, también hemos compartido momentos muy bonitos.\n\nEspero que durante estos 24 días podamos recordar muchos de ellos y crear otros nuevos.\n\nCon cariño, Ricardin.",
+      "photo": "regalo-01.jpg",
+      "riddle": {
+        "question": "Soy un círculo que no se dibuja, una distancia que desaparece sin dar un paso y un refugio que no tiene techo. ¿Qué soy?",
+        "answers": [
+          "abrazo",
+          "un abrazo",
+          "el abrazo",
+          "abarazo"
+        ]
+      },
+      "intro": "Bienvenida, detective. Tu misión es descubrir una sorpresa cada día hasta Navidad. Para abrir cada regalo tendrás que resolver su acertijo. Una vez que encuentres la respuesta correcta, podrás descubrir la sorpresa y volver a verla cuando quieras. ¡Comencemos con la primera pista!"
+    },
+    "2": {
+      "boxTitle": "Cómo sonamos",
+      "title": "La canción que terminó siendo nuestra",
+      "intro": "Hay cosas que no siempre se explican con palabras. A veces también se sienten, se recuerdan y hasta se escuchan. Para descubrir la sorpresa de hoy, primero resuelve esta pista.",
+      "riddle": {
+        "question": "No se ve,\npero puede quedarse contigo.\nNo se toca,\npero puede volverse recuerdo.\nA veces une momentos,\npersonas y emociones en una sola cosa.\n¿Qué es?",
+        "answers": [
+          "canción",
+          "cancion",
+          "una canción",
+          "una cancion",
+          "música",
+          "musica",
+          "nuestra canción",
+          "nuestra cancion"
+        ]
+      },
+      "message": "Aprovechando el Spotify Wrapped:\n\nEsta es la canción que te dije que sería nuestra por accidente. Tal vez no fue algo planeado, pero justamente por eso me gusta tanto: porque nació de manera natural entre nosotros y terminó convirtiéndose en algo especial.\n\nAhora, cada vez que la escucho, pienso en ti, en nosotros y en todos esos momentos que poco a poco se han ido volviendo recuerdos bonitos.",
+      "recordPlayer": true
+    },
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null,
+    "10": null,
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "20": null,
+    "21": null,
+    "22": null,
+    "23": null,
+    "24": null
+  },
+  "gallery": [
+    {
+      "src": "foto-01.jpg",
+      "caption": "",
+      "center": true,
+      "original": "IMG_0558.JPG"
+    },
+    {
+      "src": "foto-31.jpg",
+      "caption": "",
+      "center": false,
+      "original": "81c7cc82-b9a6-5c78-99a0-34fd3fd29481.jpg"
+    },
+    {
+      "src": "foto-32.jpg",
+      "caption": "",
+      "center": false,
+      "original": "65b62ece-9305-5c14-b38e-2b24e45b1bc3.jpg"
+    },
+    {
+      "src": "foto-02.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_0675.JPG"
+    },
+    {
+      "src": "foto-03.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_0742.JPG"
+    },
+    {
+      "src": "foto-04.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_0745.JPG"
+    },
+    {
+      "src": "foto-05.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260611_193926_623.jpg"
+    },
+    {
+      "src": "foto-06.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_004900_946.jpg"
+    },
+    {
+      "src": "foto-07.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_004916_109.jpg"
+    },
+    {
+      "src": "foto-08.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_004930_675.jpg"
+    },
+    {
+      "src": "foto-09.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_013206_280.jpg"
+    },
+    {
+      "src": "foto-10.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_20260823_013237_135.jpg"
+    },
+    {
+      "src": "foto-11.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_8974.JPG"
+    },
+    {
+      "src": "foto-12.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_8975.JPG"
+    },
+    {
+      "src": "foto-13.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_9102.JPG"
+    },
+    {
+      "src": "foto-14.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_9145.JPG"
+    },
+    {
+      "src": "foto-15.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_9153.JPG"
+    },
+    {
+      "src": "foto-16.jpg",
+      "caption": "",
+      "center": false,
+      "original": "IMG_9602.JPG"
+    },
+    {
+      "src": "foto-17.jpg",
+      "caption": "",
+      "center": false,
+      "original": "MFZU4587.JPG"
+    },
+    {
+      "src": "foto-18.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 5.58.10 PM (4).jpeg"
+    },
+    {
+      "src": "foto-19.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.03 PM (1).jpeg"
+    },
+    {
+      "src": "foto-20.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.03 PM (2).jpeg"
+    },
+    {
+      "src": "foto-21.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM (1).jpeg"
+    },
+    {
+      "src": "foto-22.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM (4).jpeg"
+    },
+    {
+      "src": "foto-23.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM (5).jpeg"
+    },
+    {
+      "src": "foto-24.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM (6).jpeg"
+    },
+    {
+      "src": "foto-25.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.04 PM.jpeg"
+    },
+    {
+      "src": "foto-26.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.05 PM (2).jpeg"
+    },
+    {
+      "src": "foto-27.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.05 PM (3).jpeg"
+    },
+    {
+      "src": "foto-28.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.05.05 PM (6).jpeg"
+    },
+    {
+      "src": "foto-29.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.22.10 PM.jpeg"
+    },
+    {
+      "src": "foto-30.jpg",
+      "caption": "",
+      "center": false,
+      "original": "WhatsApp Image 2026-11-02 at 6.23.12 PM.jpeg"
+    }
+  ]
+}
