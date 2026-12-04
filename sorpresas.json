@@ -136,7 +136,20 @@
       "message": "Quiero que sepas que eres mucho más importante para mí de lo que a veces logro expresar. Me encanta quién eres, cómo me haces sentir y la manera en que haces especiales hasta los días más normales. Espero nunca dejar de demostrarte lo mucho que significas para mí y lo feliz que me hace tenerte en mi vida. ❤️",
       "photo": "foto-01.jpg"
     },
-    "4": null,
+    "4": {
+      "boxTitle": "Canjeable por algo especial",
+      "title": "Un vale especial",
+      "intro": "Bienvenida de nuevo, detective. A diferencia de los días anteriores, la sorpresa de hoy no se puede disfrutar a través de una pantalla. Tendrás que buscarme para hacerla válida.",
+      "riddle": {
+        "question": "No se compra ni se exige,\nse construye poco a poco.\nPermite ser uno mismo sin miedo\ny se fortalece con la sinceridad.\n\n¿Qué es?",
+        "answers": [
+          "confianza",
+          "la confianza"
+        ]
+      },
+      "message": "Hoy no quiero regalarte algo que solamente puedas leer o mirar. Quiero regalarte un momento contigo, abrazarte y disfrutar de lo bonito que es tenerte cerca. ❤️",
+      "hugVoucher": true
+    },
     "5": null,
     "6": null,
     "7": null,
