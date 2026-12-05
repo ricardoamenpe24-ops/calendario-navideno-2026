@@ -150,7 +150,23 @@
       "message": "Hoy no quiero regalarte algo que solamente puedas leer o mirar. Quiero regalarte un momento contigo, abrazarte y disfrutar de lo bonito que es tenerte cerca. ❤️",
       "hugVoucher": true
     },
-    "5": null,
+    "5": {
+      "boxTitle": "Mi lugar favorito",
+      "title": "Nuestro pequeño mundo",
+      "intro": "Bienvenida de nuevo, detective.\n\nHoy quiero regalarte algo que representa ese pequeño mundo que poco a poco hemos ido construyendo juntos, lleno de risas, cariño, confianza y momentos que hacen que estar contigo sea tan especial.",
+      "riddle": {
+        "question": "No siempre es un lugar,\npero puede sentirse como uno.\nNo tiene paredes,\npero puede hacerte sentir seguro.\nA veces se construye con una persona,\nno con ladrillos.\n¿Qué es?",
+        "answers": [
+          "hogar",
+          "un hogar",
+          "mi hogar",
+          "el hogar"
+        ]
+      },
+      "snowGlobe": true,
+      "globePhoto": "regalo-05.jpg",
+      "message": "Hay personas con las que simplemente te sientes en paz, con las que todo se siente un poquito mejor y con las que puedes ser tú mismo. Y tú te has convertido en esa persona para mí, alguien con quien me siento comprendido, querido y con quien hasta los momentos más sencillos se vuelven especiales.\n\nMe encanta saber que, sin importar el lugar o lo que estemos haciendo, tu compañía tiene esa manera tan especial de hacerme feliz. Espero que sigamos construyendo este pequeño mundo juntos, porque tenerte en mi vida es algo que valoro muchísimo.\n\nY si alguna vez me preguntaran cuál es mi lugar favorito, probablemente no respondería con el nombre de un lugar, sino con el tuyo. ❤️"
+    },
     "6": null,
     "7": null,
     "8": null,
