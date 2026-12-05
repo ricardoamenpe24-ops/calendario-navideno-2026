@@ -203,7 +203,7 @@ footer{font-size:13px;opacity:.8;text-align:center}
 .hug-ticket{position:relative;overflow:hidden;background:#fff5df;color:#705b35;border:2px solid #c39d50;border-radius:16px;padding:22px 14px;text-align:center;margin:20px 0;box-shadow:0 8px 28px #0003;outline:1px solid #c39d50;outline-offset:-7px}.hug-ticket h3,.hug-ticket h2{color:#812b30;margin:8px 0}.hug-ticket p{color:#705b35;margin:10px 0}.hug-ticket .ticket-meta{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px dashed #b58b42;border-bottom:1px dashed #b58b42;padding:15px 0;margin:16px 0}.ticket-meta small{display:block;color:#80642f}.ticket-meta strong{color:#812b30}.ticket-heart{font-size:60px;color:#942e36;line-height:1.15}.ticket-barcode{height:32px;width:70%;margin:16px auto 5px;background:repeating-linear-gradient(90deg,#705b35 0 2px,transparent 2px 5px,#705b35 5px 6px,transparent 6px 9px,#705b35 9px 13px,transparent 13px 16px)}.ticket-stamp{color:#24684a!important;font-weight:bold;letter-spacing:2px;border:2px solid #24684a;border-radius:8px;padding:8px;display:inline-block}.ticket-caption{font-size:11px;letter-spacing:1px}.hug-spark{z-index:9999!important}
 </style>
 <style>
-.sg-wrap{max-width:410px;margin:14px auto 20px;text-align:center}.sg-btn{display:block;width:100%;border:0;background:none;cursor:pointer;padding:0;touch-action:manipulation;transform-origin:50% 88%;-webkit-tap-highlight-color:transparent}.sg-btn svg{width:100%;display:block;overflow:visible}.sg-btn.sg-shake{animation:sgshake .75s ease-in-out}@keyframes sgshake{0%,100%{transform:rotate(0)}12%,38%,64%{transform:translateX(-4px) rotate(-4deg)}25%,51%,77%{transform:translateX(4px) rotate(4deg)}90%{transform:rotate(-1deg)}}.sg-hint{font-size:12px!important;opacity:.8;text-align:center}.sg-phrase{font:italic 24px Georgia,serif!important;text-align:center;color:#ba914d!important;margin:12px auto 24px!important}.sg-message{white-space:pre-line;line-height:1.65}@media(prefers-reduced-motion:reduce){.sg-btn.sg-shake{animation:none}}
+.sg-wrap{max-width:410px;margin:14px auto 20px;text-align:center}.sg-btn{display:block;width:100%;border:0;background:none;cursor:pointer;padding:0;touch-action:manipulation;transform-origin:50% 88%;-webkit-tap-highlight-color:transparent}.sg-btn svg{width:100%;height:auto;aspect-ratio:360/385;display:block;overflow:visible;min-height:180px}.sg-btn.sg-shake{animation:sgshake .75s ease-in-out}@keyframes sgshake{0%,100%{transform:rotate(0)}12%,38%,64%{transform:translateX(-4px) rotate(-4deg)}25%,51%,77%{transform:translateX(4px) rotate(4deg)}90%{transform:rotate(-1deg)}}.sg-hint{font-size:12px!important;opacity:.8;text-align:center}.sg-phrase{font:italic 24px Georgia,serif!important;text-align:center;color:#ba914d!important;margin:12px auto 24px!important}.sg-message{white-space:pre-line;line-height:1.65}@media(prefers-reduced-motion:reduce){.sg-btn.sg-shake{animation:none}}
 </style></head>
 <body>
 <main>
@@ -358,7 +358,7 @@ function renderHugVoucher(parent,n,d){
 
 function renderSnowGlobe(parent,d){
  const wrap=el('div',null,parent);wrap.className='sg-wrap';const btn=el('button',null,wrap);btn.type='button';btn.className='sg-btn';btn.setAttribute('aria-label','Agitar la esfera de nieve');
- btn.innerHTML=`<svg viewBox="0 0 360 385" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+ btn.innerHTML=`<svg width="360" height="385" viewBox="0 0 360 385" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"><defs>
  <radialGradient id="sgglass" cx="32%" cy="22%" r="82%"><stop stop-color="#a9d0df"/><stop offset=".55" stop-color="#456b7b"/><stop offset="1" stop-color="#182e40"/></radialGradient>
  <radialGradient id="sgshine" cx="43%" cy="40%" r="60%"><stop offset=".65" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#d5f1ff" stop-opacity=".45"/></radialGradient>
  <linearGradient id="sggold"><stop stop-color="#79501e"/><stop offset=".25" stop-color="#e5bd70"/><stop offset=".48" stop-color="#fff0bb"/><stop offset=".72" stop-color="#c39343"/><stop offset="1" stop-color="#77501e"/></linearGradient>
@@ -373,7 +373,7 @@ function renderSnowGlobe(parent,d){
  <ellipse cx="180" cy="245" rx="115" ry="10" fill="#fff" opacity=".75"/><g class="sg-flakes"></g><circle cx="180" cy="151" r="139" fill="url(#sgshine)"/></g>
  <path d="M54 119Q67 48 132 27" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/><path d="M304 168Q300 214 280 239" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".45"/>
  <ellipse cx="180" cy="280" rx="117" ry="18" fill="url(#sggold)" stroke="#93682d" stroke-width="2"/><path d="M64 280Q180 307 296 280L318 345Q180 380 42 345Z" fill="url(#sgred)" stroke="#98672d" stroke-width="2"/><path d="M64 281Q180 308 296 281M44 340Q180 374 316 340" stroke="url(#sggold)" fill="none" stroke-width="6"/><rect x="88" y="310" width="184" height="32" rx="7" fill="url(#sggold)" stroke="#79501e"/><text x="180" y="330" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#542e20">Nuestro pequeño mundo</text></svg>`;
- btn.querySelector('.sg-photo').setAttribute('href',d.globePhoto);const hint=el('p','Toca la esfera para agitar la nieve',wrap);hint.className='sg-hint';const phrase=el('p','Tú eres mi hogar. ❤️',parent);phrase.className='sg-phrase';el('p',d.message,parent).className='sg-message';
+ const img=btn.querySelector('.sg-photo'); const photoURL=new URL(d.globePhoto||'regalo-05.jpg',document.baseURI).href; img.setAttribute('href',photoURL); img.setAttributeNS('http://www.w3.org/1999/xlink','xlink:href',photoURL);const hint=el('p','Toca la esfera para agitar la nieve',wrap);hint.className='sg-hint';const phrase=el('p','Tú eres mi hogar. ❤️',parent);phrase.className='sg-phrase';el('p',d.message,parent).className='sg-message';
  const ns='http://www.w3.org/2000/svg',front=btn.querySelector('.sg-flakes'),back=btn.querySelector('.sg-backflakes');let energy=0,last=0;
  const flakes=Array.from({length:125},(_,i)=>{const node=document.createElementNS(ns,'circle'),f={node,x:180+(Math.random()-.5)*260,y:20+Math.random()*260,vx:0,vy:0,s:0.25+Math.random()*.8};node.setAttribute('r',i<40?0.8+Math.random():1+Math.random()*2);node.setAttribute('fill','#fff');node.setAttribute('opacity',i<40?.45:.85);(i<40?back:front).append(node);return f});
  function animate(t){if(!btn.isConnected)return;const dt=last?Math.min(2,(t-last)/16.67):1;last=t;energy*=Math.pow(.985,dt);for(const [i,f] of flakes.entries()){f.vx=f.vx*.97+Math.sin(i+f.y*.035)*energy*.09;f.vy=f.vy*.97+(Math.random()-.5)*energy*.24;f.x+=(f.vx+Math.sin(f.y*.04+i)*.18)*dt;f.y+=(f.s+f.vy)*dt;const dx=f.x-180,dy=f.y-151;if(dx*dx+dy*dy>138*138){if(dy>0&&energy<.15){f.y=20+Math.random()*40;f.x=180+(Math.random()-.5)*110;f.vx=0;f.vy=0;}else{const k=135/Math.hypot(dx,dy);f.x=180+dx*k;f.y=151+dy*k;f.vx*=-.6;f.vy*=-.6;}}f.node.setAttribute('cx',f.x);f.node.setAttribute('cy',f.y);}requestAnimationFrame(animate);}
@@ -389,7 +389,7 @@ function openDay(n){
     el('p','Disponible el '+n+' de diciembre de 2026.',c);
     return;
   }
-  let d=data.days[n];
+  let d=n===5?embeddedData.days[5]:data.days[n];
   if(!d?.title){
     el('h2','Sorpresa en preparación',c);
     el('p','Esta pista todavía se está preparando. Vuelve más tarde.',c);
@@ -415,7 +415,7 @@ function openDay(n){
   show();
   el('h2',d.title,c);
   if(d.hugVoucher){renderHugVoucher(c,n,d);return;}
-  if(d.snowGlobe){renderSnowGlobe(c,d);return;}
+  if(n===5||d.snowGlobe){renderSnowGlobe(c,d);return;}
   if(d.recordPlayer) renderRecordPlayer(c);
   if(d.crossword) el('p','¡Misión completada!',c).className='cw-status';
   el('p',d.message||'',c);
@@ -453,7 +453,7 @@ async function refresh(){
     let r=await fetch('sorpresas.json?v='+Date.now(),{cache:'no-store'});
     if(!r.ok) throw Error();
     const remote=await r.json();
-    data={...embeddedData,...remote,days:{...embeddedData.days,...remote.days,3:remote.days?.[3]?.crossword?.entries?.length===10?remote.days[3]:embeddedData.days[3],4:remote.days?.[4]?.hugVoucher?remote.days[4]:embeddedData.days[4],5:remote.days?.[5]?.snowGlobe?remote.days[5]:embeddedData.days[5]}};
+    data={...embeddedData,...remote,days:{...embeddedData.days,...remote.days,3:remote.days?.[3]?.crossword?.entries?.length===10?remote.days[3]:embeddedData.days[3],4:remote.days?.[4]?.hugVoucher?remote.days[4]:embeddedData.days[4],5:embeddedData.days[5]}};
     if(!$('galleryScreen').hidden) renderGallery();
     $('status').textContent='';
   }catch{
