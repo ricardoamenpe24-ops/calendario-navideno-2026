@@ -167,7 +167,32 @@
       "globePhoto": "regalo-05.jpg",
       "message": "Hay personas con las que simplemente te sientes en paz, con las que todo se siente un poquito mejor y con las que puedes ser tú mismo. Y tú te has convertido en esa persona para mí, alguien con quien me siento comprendido, querido y con quien hasta los momentos más sencillos se vuelven especiales.\n\nMe encanta saber que, sin importar el lugar o lo que estemos haciendo, tu compañía tiene esa manera tan especial de hacerme feliz. Espero que sigamos construyendo este pequeño mundo juntos, porque tenerte en mi vida es algo que valoro muchísimo.\n\nY si alguna vez me preguntaran cuál es mi lugar favorito, probablemente no respondería con el nombre de un lugar, sino con el tuyo. ❤️"
     },
-    "6": null,
+    "6": {
+      "boxTitle": "Por ser tú",
+      "title": "10 cosas que amo de ti",
+      "intro": "Bienvenida de nuevo, detective. Hay tantas cosas que me encantan de ti que probablemente necesitaría mucho más que un solo regalo para mencionarlas todas. Por hoy, decidí escribirte diez de ellas.",
+      "riddle": {
+        "question": "No siempre necesita palabras,\nse esconde en los pequeños detalles,\nse demuestra de muchas maneras\ny hace que alguien se sienta especial.\n¿Qué es?",
+        "answers": [
+          "cariño",
+          "el cariño",
+          "carino"
+        ]
+      },
+      "letters": [
+        "Tu manera de entenderme, incluso cuando no digo nada.",
+        "Tus abrazos y la tranquilidad que encuentro en ellos.",
+        "Tu inteligencia y esa maravillosa forma que tienes de pensar.",
+        "Tu sentido del humor y nuestras pequeñas tonterías.",
+        "La confianza que me transmites para ser yo mismo.",
+        "Tu manera tan particular de demostrarme cariño.",
+        "Tu sonrisa y la felicidad de verte sonreír.",
+        "Los pequeños detalles que tienes conmigo.",
+        "Tu compañía, incluso cuando no estamos haciendo nada especial.",
+        "Tu forma de ser, porque me encantas tal y como eres."
+      ],
+      "message": "No te quiero solamente por las cosas que haces, sino por la maravillosa persona que eres. Estas son únicamente diez razones de todas las que podría escribirte, porque cada día descubro algo más que me encanta de ti.\n\nY aunque podría darte muchísimas razones más, todas se resumen en una sola: te quiero simplemente por ser tú. ❤️"
+    },
     "7": null,
     "8": null,
     "9": null,
