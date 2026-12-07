@@ -193,7 +193,22 @@
       ],
       "message": "No te quiero solamente por las cosas que haces, sino por la maravillosa persona que eres. Estas son únicamente diez razones de todas las que podría escribirte, porque cada día descubro algo más que me encanta de ti.\n\nY aunque podría darte muchísimas razones más, todas se resumen en una sola: te quiero simplemente por ser tú. ❤️"
     },
-    "7": null,
+    "7": {
+      "boxTitle": "Tu reflejo",
+      "title": "Si pudieras verte con mis ojos",
+      "intro": "Bienvenida de nuevo, detective. Hoy quiero mostrarte algo que tengo la suerte de apreciar cada vez que estoy en la escuela: a ti. Por un momento, quisiera prestarte mis ojos para que descubras un poquito de lo maravilloso que veo en ti.",
+      "riddle": {
+        "question": "No tengo ojos, pero puedo verte.\nNo tengo vida, pero imito tus movimientos.\nNo tengo palabras, pero puedo mostrarte mucho.\nY aunque me tengas enfrente, lo que ves no soy yo.\n\n¿Qué soy?",
+        "answers": [
+          "espejo",
+          "el espejo",
+          "un espejo"
+        ]
+      },
+      "mirror": true,
+      "photo": "regalo-07.jpg",
+      "message": "Si pudieras verte con mis ojos, aunque fuera por un instante, entenderías por qué me pareces una persona tan maravillosa. Verías lo mucho que admiro tu inteligencia, tu rareza, tu sentido del humor y esa manera tan especial que tienes de ser tú.\n\nQuizás para ti muchas de esas cosas sean normales, pero para mí son pequeños detalles que te hacen increíble. Me encanta escucharte, conocer tu manera de pensar y descubrir cada día algo nuevo de ti.\n\n«Te quiero así como eres, con todo lo bueno que no ves y todo lo malo que dices tener».\n\nOjalá pudieras verte, aunque fuera por un momento, con el mismo cariño y admiración con los que yo te veo. Porque más allá de lo bonita que me pareces, lo que realmente me encanta de ti es la persona que eres. ❤️"
+    },
     "8": null,
     "9": null,
     "10": null,
