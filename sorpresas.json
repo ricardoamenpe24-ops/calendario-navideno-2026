@@ -209,7 +209,23 @@
       "photo": "regalo-07.jpg",
       "message": "Si pudieras verte con mis ojos, aunque fuera por un instante, entenderías por qué me pareces una persona tan maravillosa. Verías lo mucho que admiro tu inteligencia, tu rareza, tu sentido del humor y esa manera tan especial que tienes de ser tú.\n\nQuizás para ti muchas de esas cosas sean normales, pero para mí son pequeños detalles que te hacen increíble. Me encanta escucharte, conocer tu manera de pensar y descubrir cada día algo nuevo de ti.\n\n«Te quiero así como eres, con todo lo bueno que no ves y todo lo malo que dices tener».\n\nOjalá pudieras verte, aunque fuera por un momento, con el mismo cariño y admiración con los que yo te veo. Porque más allá de lo bonita que me pareces, lo que realmente me encanta de ti es la persona que eres. ❤️"
     },
-    "8": null,
+    "8": {
+      "boxTitle": "Bajo el mismo cielo",
+      "title": "Nuestro propio cielo",
+      "intro": "Bienvenida de nuevo, detective. Si pudiera, te bajaría el cielo entero, pero hoy quiero regalarte unas cuantas estrellas. Espero que, al descubrir la sorpresa de hoy, entiendas por qué las elegí. ❤️",
+      "riddle": {
+        "question": "Somos pequeñas luces en la inmensidad,\naunque nos separen enormes distancias.\nSi alguien nos une con su imaginación,\npodemos convertirnos en una figura.\n¿Qué somos?",
+        "answers": [
+          "estrellas",
+          "las estrellas",
+          "estrella",
+          "una estrella"
+        ]
+      },
+      "constellation": false,
+      "message": "Entre tantas personas, tantos lugares y tantas posibilidades, qué bonito haber coincidido contigo. Me gusta pensar en todas las pequeñas casualidades que hicieron posible que nos conociéramos y en lo mucho que agradezco que hayan sucedido.\n\nSi pudiera elegir una estrella para representar cada momento bonito que he compartido contigo, probablemente terminaríamos teniendo nuestro propio cielo. ❤️",
+      "starMap": true
+    },
     "9": null,
     "10": null,
     "11": null,
