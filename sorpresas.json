@@ -226,7 +226,21 @@
       "message": "Entre tantas personas, tantos lugares y tantas posibilidades, qué bonito haber coincidido contigo. Me gusta pensar en todas las pequeñas casualidades que hicieron posible que nos conociéramos y en lo mucho que agradezco que hayan sucedido.\n\nSi pudiera elegir una estrella para representar cada momento bonito que he compartido contigo, probablemente terminaríamos teniendo nuestro propio cielo. ❤️",
       "starMap": true
     },
-    "9": null,
+    "9": {
+      "boxTitle": "Un pequeño tesoro",
+      "title": "Nuestro cofre de recuerdos",
+      "intro": "Bienvenida de nuevo, detective. Hoy tendrás que hacer honor a tu nombre. He guardado algo especial para ti, pero esta vez tendrás que utilizar tus habilidades de investigación para descubrirlo.",
+      "chest": true,
+      "message": "Si pudiera guardar en un cofre todos los momentos bonitos que hemos vivido, creo que nunca terminaría de llenarlo. Desde nuestras conversaciones hasta las risas por cosas que solo nosotros entendemos, cada pequeño momento contigo se ha convertido en un recuerdo que me gusta guardar.\n\nGracias por todos esos recuerdos y por los que todavía nos faltan por crear. Al final, el verdadero tesoro no es lo que hay dentro de este cofre, sino la suerte de haberte conocido. Te quiero muchísimo, detective. ❤️",
+      "riddle": {
+        "question": "Guardo secretos sin poder hablar,\nprotejo tesoros que nadie puede tocar,\ny aunque no tenga nada que esconder,\nsolo con la clave me podrás abrir.\n¿Qué soy?",
+        "answers": [
+          "cofre",
+          "un cofre",
+          "el cofre"
+        ]
+      }
+    },
     "10": null,
     "11": null,
     "12": null,
