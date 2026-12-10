@@ -897,9 +897,10 @@ function renderSecret10(c){
 
   const pages=final.querySelectorAll('.book10-page');
   el('h3','¡Caso resuelto, detective!',pages[0]);
-  el('p','Una vez más has demostrado lo inteligente, ingeniosa y perseverante que eres. Sabía que podía confiar en tus habilidades para resolver este misterio.',pages[0]);
-  el('p','Espero que hayas disfrutado esta pequeña investigación tanto como yo disfruté preparándola para ti.',pages[0]);
-  el('p','Te has ganado lo que encontrarás en la siguiente página.',pages[0]);
+  el('p','Una vez más has demostrado lo inteligente, ingeniosa y perseverante que eres. Sabía que, sin importar lo complicado que fuera el misterio, encontrarías la manera de resolverlo.',pages[0]);
+  el('p','Espero que hayas disfrutado cada pequeña prueba tanto como yo disfruté preparándolas para ti.',pages[0]);
+  el('p','Esta vez, como recompensa por todo tu esfuerzo y por tratarse de nuestro décimo regalo, quise hacer algo diferente. Preparé algo un poquito más especial que espero consiga sacarte una sonrisa.',pages[0]);
+  const farewell10=el('p','',pages[0]);el('strong','Felicidades, detective. Te has ganado lo que te espera en la siguiente página.',farewell10);
   el('h3','El último secreto',pages[1]);
   el('div','▷',pages[1]).className='book10-video-icon';
   const videoBtn=el('button','Descubrir mi recompensa',pages[1]);videoBtn.className='action';
@@ -927,7 +928,7 @@ function openVideo10(c){
   start.onclick=()=>{
     if(load(key).length){locked();return;}
     start.disabled=true;feedback.textContent='Cargando video…';
-    const player=el('video','',stage);player.src='secreto10.mp4';player.playsInline=true;player.preload='auto';player.controls=false;player.disablePictureInPicture=true;player.setAttribute('controlslist','nodownload nofullscreen noremoteplayback');player.addEventListener('contextmenu',e=>e.preventDefault());
+    const player=el('video','',stage);player.src='secreto10.mp4';player.defaultPlaybackRate=0.90;player.playbackRate=0.90;player.preservesPitch=true;player.webkitPreservesPitch=true;player.playsInline=true;player.preload='auto';player.controls=false;player.disablePictureInPicture=true;player.setAttribute('controlslist','nodownload nofullscreen noremoteplayback');player.addEventListener('contextmenu',e=>e.preventDefault());
     let started=false,furthest=0,closed=false;let watcher;
     function cleanup(){closed=true;clearInterval(watcher);player.pause();player.removeAttribute('src');player.load();}
     player.addEventListener('playing',()=>{if(closed)return;if(!started){started=true;save(key,[1]);Array.from(stage.children).filter(node=>node!==player).forEach(node=>node.remove());const bar=el('progress','',stage);bar.className='video10-progress';bar.max=1;bar.value=0;const pause=el('button','Pausar',stage);pause.className='action';pause.onclick=()=>{if(player.paused){player.play().catch(()=>{});}else player.pause();};player.onpause=()=>pause.textContent='Continuar';player.onplay=()=>pause.textContent='Pausar';player.addEventListener('timeupdate',()=>{if(!player.seeking)furthest=Math.max(furthest,player.currentTime);bar.value=player.duration?player.currentTime/player.duration:0;});player.addEventListener('seeking',()=>{if(Math.abs(player.currentTime-furthest)>0.7)player.currentTime=furthest;});}});
