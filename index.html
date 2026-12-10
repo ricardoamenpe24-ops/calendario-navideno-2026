@@ -915,27 +915,39 @@ function renderSecret10(c){
 
 function openVideo10(c){
   c.replaceChildren();const stage=el('div','',c);stage.className='video10-stage';
-  const key='video10-consumed';
-  function locked(){stage.replaceChildren();el('div','✧',stage).className='seal';el('h2','Ya has descubierto este secreto',stage);el('p','Este video ya fue reproducido en este navegador.',stage);const back=el('button','Volver al libro',stage);back.className='action';back.onclick=()=>openDay(10);}
+  const key='video10-finished-v2', posKey='video10-position-v2';
+  function backButton(){const b=el('button','Volver al libro',stage);b.className='action';b.onclick=()=>openDay(10);}
+  function locked(){stage.replaceChildren();el('div','✧',stage).className='seal';el('h2','Ya has descubierto este secreto',stage);el('p','Este video ya fue reproducido en este navegador.',stage);backButton();}
   if(load(key).length){locked();return;}
   el('div','✧',stage).className='seal';el('h2','Para tus ojos solamente',stage);
   el('p','Este video es personal e intransferible. El reproductor está preparado para verlo una sola vez.',stage);
   el('p','Busca un lugar tranquilo, ponte tus audífonos y asegúrate de tener tiempo suficiente para verlo.',stage);
-  el('p','Puedes pausarlo, pero al salir o terminar no podrás volver a reproducirlo desde aquí.',stage);
-  const start=el('button','Romper el sello y reproducir',stage);start.className='action';
-  const back=el('button','Volver al libro',stage);back.className='action';back.onclick=()=>openDay(10);
-  const feedback=el('p','',stage);feedback.setAttribute('aria-live','polite');
+  el('p','Puedes pausarlo y continuar si se interrumpe. Al terminar, quedará bloqueado.',stage);
+  const start=el('button','Romper el sello y reproducir',stage);start.className='action';backButton();
   start.onclick=()=>{
-    if(load(key).length){locked();return;}
-    start.disabled=true;feedback.textContent='Cargando video…';
-    const player=el('video','',stage);player.src='secreto10.mp4';player.defaultPlaybackRate=0.90;player.playbackRate=0.90;player.preservesPitch=true;player.webkitPreservesPitch=true;player.playsInline=true;player.preload='auto';player.controls=false;player.disablePictureInPicture=true;player.setAttribute('controlslist','nodownload nofullscreen noremoteplayback');player.addEventListener('contextmenu',e=>e.preventDefault());
-    let started=false,furthest=0,closed=false;let watcher;
-    function cleanup(){closed=true;clearInterval(watcher);player.pause();player.removeAttribute('src');player.load();}
-    player.addEventListener('playing',()=>{if(closed)return;if(!started){started=true;save(key,[1]);Array.from(stage.children).filter(node=>node!==player).forEach(node=>node.remove());const bar=el('progress','',stage);bar.className='video10-progress';bar.max=1;bar.value=0;const pause=el('button','Pausar',stage);pause.className='action';pause.onclick=()=>{if(player.paused){player.play().catch(()=>{});}else player.pause();};player.onpause=()=>pause.textContent='Continuar';player.onplay=()=>pause.textContent='Pausar';player.addEventListener('timeupdate',()=>{if(!player.seeking)furthest=Math.max(furthest,player.currentTime);bar.value=player.duration?player.currentTime/player.duration:0;});player.addEventListener('seeking',()=>{if(Math.abs(player.currentTime-furthest)>0.7)player.currentTime=furthest;});}});
-    player.addEventListener('ended',()=>{cleanup();locked();});
-    player.addEventListener('error',()=>{if(closed)return;cleanup();if(started){locked();}else{player.remove();start.disabled=false;feedback.textContent='No se pudo cargar el video. Intenta otra vez.';}});
+    stage.replaceChildren();
+    const player=el('video','',stage);player.playsInline=true;player.setAttribute('playsinline','');player.setAttribute('webkit-playsinline','');player.preload='auto';player.defaultPlaybackRate=.9;player.playbackRate=.9;player.preservesPitch=true;player.webkitPreservesPitch=true;
+    player.src=new URL('secreto10.mp4',location.href).href;
+    const feedback=el('p','Cargando video…',stage);feedback.setAttribute('aria-live','polite');
+    const bar=el('progress','',stage);bar.className='video10-progress';bar.max=1;bar.value=0;
+    const pause=el('button','Reproducir / continuar',stage);pause.className='action';
+    const retry=el('button','Reintentar carga',stage);retry.className='action';retry.hidden=true;
+    let checkpoint=Number(load(posKey)[0])||0, closed=false, finished=false, watcher;
+    function remember(){if(!finished&&Number.isFinite(player.currentTime)&&player.currentTime>checkpoint){checkpoint=player.currentTime;save(posKey,[checkpoint]);}}
+    function cleanup(){if(closed)return;remember();closed=true;clearInterval(watcher);player.pause();player.removeAttribute('src');player.load();}
+    function play(){if(closed)return;player.playbackRate=.9;const p=player.play();if(p&&p.catch)p.catch(()=>{if(!closed&&!finished){feedback.textContent='Toca Reproducir / continuar para iniciar el video.';pause.textContent='Reproducir / continuar';retry.hidden=false;}});}
+    player.addEventListener('loadedmetadata',()=>{if(checkpoint>0&&checkpoint<player.duration)player.currentTime=checkpoint;player.playbackRate=.9;});
+    player.addEventListener('playing',()=>{feedback.textContent='';retry.hidden=true;pause.textContent='Pausar';});
+    player.addEventListener('waiting',()=>{if(!closed)feedback.textContent='Cargando video…';});
+    player.addEventListener('pause',()=>{if(!closed&&!finished){remember();pause.textContent='Reproducir / continuar';}});
+    player.addEventListener('timeupdate',()=>{remember();if(player.duration)bar.value=player.currentTime/player.duration;});
+    player.addEventListener('ended',()=>{finished=true;save(key,[1]);save(posKey,[]);cleanup();locked();});
+    player.addEventListener('error',()=>{if(closed)return;feedback.textContent='No se pudo cargar el video. Comprueba tu conexión e intenta de nuevo.';retry.hidden=false;});
+    pause.onclick=()=>{if(player.paused)play();else player.pause();};
+    retry.onclick=()=>{remember();player.load();play();};
+    const back=el('button','Volver al libro',stage);back.className='action';back.onclick=()=>{cleanup();openDay(10);};
     watcher=setInterval(()=>{if(!stage.isConnected||!$('modal').classList.contains('active'))cleanup();},250);
-    player.play().catch(()=>{if(closed||started)return;cleanup();player.remove();start.disabled=false;feedback.textContent='No se pudo iniciar el video. Intenta otra vez.';});
+    play();
   };
 }
 
