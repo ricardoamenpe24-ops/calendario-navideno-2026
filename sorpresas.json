@@ -241,7 +241,19 @@
         ]
       }
     },
-    "10": null,
+    "10": {
+      "boxTitle": "Nada fue casualidad",
+      "title": "El secreto de los regalos",
+      "intro": "Bienvenida de nuevo, detective. Durante los últimos nueve días has descubierto muchas cosas y he podido mostrarte un poco más de mi cariño por ti. Sin embargo, quizá hayas pasado por alto algunos detalles de los regalos anteriores. Es hora de mirar más de cerca.\n\nEl regalo de hoy será algo distinto y, una vez más, tendrás que recurrir a tus habilidades detectivescas para resolver un nuevo caso. Esta vez, el misterio comenzó mucho antes de que llegaras aquí.",
+      "riddle": {
+        "question": "Guardo secretos sin poder hablar,\nprotejo tesoros que nadie puede tocar,\ny aunque no tenga nada que esconder,\nsolo con la clave me podrás abrir.\n¿Qué soy?",
+        "answers": [
+          "cofre",
+          "un cofre",
+          "el cofre"
+        ]
+      }
+    },
     "11": null,
     "12": null,
     "13": null,
